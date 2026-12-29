@@ -1,0 +1,19 @@
+[project]
+name = "ai-chat-terminal-client"
+version = "0.1.0"
+description = "A terminal client for chatting to any AI model using Openrouter"
+readme = "README.md"
+authors = [
+    { name = "Carl Joven", email = "carljoven626@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "openai>=3.76.1",
+]
+
+[project.scripts]
+ai-chat-terminal-client = "ai_chat_terminal_client:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
